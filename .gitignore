@@ -1,0 +1,18 @@
+# Node dependencies
+node_modules/
+complaint-system/backend/node_modules/
+
+# Environment files
+.env
+complaint-system/backend/.env
+
+# Uploaded files
+complaint-system/backend/uploads/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+*.log
